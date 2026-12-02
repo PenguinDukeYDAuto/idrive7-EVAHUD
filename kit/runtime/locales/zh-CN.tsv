@@ -1171,3 +1171,67 @@ up	升挡
 down	降挡
 skip	跳挡降挡
 m ago	分钟前
+A.T. Field	A.T. 力场
+A: Command room	A：指挥室
+AFR ANOMALY	空燃比异常
+AFR ANOMALY: lean at	空燃比过稀阈值
+AFR ANOMALY: rich at	空燃比过浓阈值
+B: Active limit	B：动态限值
+Battle display	战备显示
+C1: Big clock	C1：大时钟
+C2: Title card	C2：标题卡
+C3: Tokyo-3 (whole cluster)	C3：第三新东京市（整块仪表）
+Comfort	舒适
+Comfort HUD (HUD + Dash)	舒适模式 HUD（HUD 和仪表）
+Comfort HUD (HUD only)	舒适模式 HUD（仅 HUD）
+Comfort dash (Dash only)	舒适模式仪表（仅仪表）
+Comfort dash (HUD + Dash)	舒适模式仪表（HUD 和仪表）
+D: Battle stations (whole cluster)	D：战备画面（整块仪表）
+Dash only	仅仪表
+Design B: middle shows	B 布局的中部显示
+E1: Fuel use	E1：油耗
+E2: Hex rings	E2：六边形环
+E3: Active limit (whole cluster)	E3：动态限值（整块仪表）
+EMERGENCY (knock)	紧急：爆震
+EMERGENCY: knock retard at	爆震点火延迟警告阈值
+EVA	EVA 抬头显示
+EVA message	EVA 消息
+Eco Pro	节能
+Eco Pro HUD (HUD + Dash)	ECO PRO HUD（HUD 和仪表）
+Eco Pro HUD (HUD only)	ECO PRO HUD（仅 HUD）
+Eco Pro dash (Dash only)	ECO PRO 仪表（仅仪表）
+Eco Pro dash (HUD + Dash)	ECO PRO 仪表（HUD 和仪表）
+FUEL CRITICAL	燃油压力严重异常
+FUEL CRITICAL: rail pressure at	共轨燃油压力警告阈值
+Full-screen alerts	全屏警告
+God's in his heaven	神在天上
+HUD	抬头显示
+HUD + Dash	HUD 和仪表
+HUD calibration grid	HUD 校准网格
+HUD only	仅抬头显示
+Head unit's clock	跟随车机时钟
+Hide the alerts showing now (until they clear)	隐藏当前警告，直到警告解除
+Human Instrumentality	人类补完计划
+MAGI unanimous	MAGI 判定一致
+MULTIPLE ALERTS	多项警告
+Mode	模式
+Mustn't run away	不能逃避
+NERV battle display on the windshield HUD and the instrument cluster: giant gear, rev bar, speed and full-screen title-card alerts	在兼容的 HUD 上显示驾驶与车辆数据。
+No Angel detected	未检测到使徒
+OVERBOOST	增压过高
+OVERBOOST: boost at	增压过高阈值
+OVERHEAT	过热
+OVERHEAT: coolant at	冷却液过热阈值
+Off (BMW's own)	关闭（使用 BMW 原厂显示）
+Original (whole cluster)	原始布局（整块仪表）
+Preview an alert (parked only)	预览警告（仅限驻车）
+Sport	运动
+Sport HUD (HUD + Dash)	运动模式 HUD（HUD 和仪表）
+Sport HUD (HUD only)	运动模式 HUD（仅 HUD）
+Sport dash (Dash only)	运动模式仪表（仅仪表）
+Sport dash (HUD + Dash)	运动模式仪表（HUD 和仪表）
+Starting the HUD	正在启动抬头显示
+Time	时间
+Time zone (GMT offset)	时区（GMT 偏移）
+page	页
+running	运行中
